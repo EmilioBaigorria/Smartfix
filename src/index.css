@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-header: #101C4C;
+    --color-light-header: oklch(0.35 0.14 23);
+    --color-footer: oklch(0.35 0.14 23);
+    --color-fondo-celeste: #B6CBE8;
+    --color-texto: #333333;
+    --font-inter: 'Inter', sans-serif;
+}
+
+@layer utilities {
+    .text-shadow-subtitle {
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.9), 4px 4px 8px rgba(0,0,0,0.6);
+    }
+
+    .titulo-pagina {
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.9), 4px 4px 8px rgba(0,0,0,0.6);
+        font-family: 'Inter', sans-serif;
+        font-size: 3.75rem;   /* text-6xl */
+        font-weight: 800;     /* font-extrabold, asumo que lo tenías */
+        color: white;
+    }
+
+    .numero-stat {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    .texto-stat {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-top:-10px
+    }
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a1235;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3347a0;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3d52b5;
+}
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #3347a0 #0a1235;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
