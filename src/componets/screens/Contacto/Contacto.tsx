@@ -56,7 +56,8 @@ export const Contacto = () => {
               serviceType: '',
             }
           }
-          onSubmit={(values, { setSubmitting }) => {
+          onSubmit={(values) => {
+            console.log(values)
           }}
         >
           {({
@@ -66,7 +67,6 @@ export const Contacto = () => {
             handleChange,
             handleBlur,
             handleSubmit,
-            isSubmitting,
           }) => (
             <form className='w-8/12 flex flex-col items-center gap-2' onSubmit={handleSubmit}>
               <div>

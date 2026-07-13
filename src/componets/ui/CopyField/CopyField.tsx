@@ -1,4 +1,4 @@
-import React, { useState, type FC } from 'react'
+import { useState, type FC } from 'react'
 
 interface ICopyField {
     label: string
